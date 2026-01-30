@@ -1,8 +1,12 @@
 <h1 align="center">Hi 👋, I'm Muhammad Zubair </h1>
 
-- 🔭 I’m currently working on Flutter
-- 💬 Ask me anything about Flutter 
-- 🌱 I’m currently learning Backend 
+
+> **Flutter Developer | Freelancer**
+
+I’m **Muhammad Zubair**, a **Flutter Developer with 1 year of experience**, working as a freelancer on **Fiverr**. I build **cross-platform mobile apps** using **Flutter and Dart**, focusing on **clean UI, smooth performance, and user-friendly design**.
+
+As a Flutter developer, I work on **converting UI designs into functional mobile apps**, **integrating APIs**, **managing app state**, and **ensuring responsive and user-friendly experiences** on both **Android and iOS platforms**. I am passionate about **learning new technologies**, **improving app performance**, and **delivering high-quality solutions** that meet client requirements. My goal is to **grow as a mobile application developer** and **contribute to impactful, real-world projects**.
+
 - 📫 How to reach me: zksanghi750@gmail.com
 
 ### 📱 Mobile Development
